@@ -1,0 +1,11 @@
+*.data
+*.log
+*.out
+.idea*
+*.DS_Store
+main
+vendor
+.run/*
+.vscode/launch.json
+.cursor
+logs
